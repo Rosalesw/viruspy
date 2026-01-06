@@ -1,3 +1,4 @@
+#ayudame a hacer un script en Python que trate de una bola siguiendo el cursor del Maus y que cada vez que choque con el cursor se multiplique hasta un límite de 20, el script debe correr fuera de la ventana, por ejemplo si entro a Chrome que siga funcionando y si cierro el vs code que siga funcionando con un límite de 20
 import pygame
 import sys
 import math
